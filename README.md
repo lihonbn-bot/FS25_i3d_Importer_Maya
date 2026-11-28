@@ -1,0 +1,7 @@
+安装：放到 Maya plug-ins 目录。 使用：菜单栏 → FS25 i3d → Import Full i3d...
+
+<img width="603" height="250" alt="image" src="https://github.com/user-attachments/assets/62fdbece-7b31-4682-abba-07f02e852aeb" />
+<img width="600" height="152" alt="image" src="https://github.com/user-attachments/assets/829a6f47-8030-4afe-88f3-49f0db1b14a0" />
+<img width="431" height="135" alt="image" src="https://github.com/user-attachments/assets/040bbd0f-3728-4b4a-ab0c-5d1b87bfb64c" />
+需要安装Farming Simulator 25，并将文件夹目录加入到插件中。
+可以导入游戏本体i3d模型，也可导入模组模型。当选择一个i3d文件时，插件会自动选择一个同名的xml作为配置文件，如果目录内没有同名的xml文件，则需要手动指定一个。
